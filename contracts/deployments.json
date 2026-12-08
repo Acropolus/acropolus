@@ -1,0 +1,26 @@
+{
+  "chainId": 99901,
+  "address": "0x2D73997d92dACbba952745313C603a2D983eb933",
+  "block": 19714536,
+  "tx": "0x840ecdc9aee194fb5e3ca39b61d47aae4a3550e795e5b6ae9d4a845fe71f21e4",
+  "deployer": "0xAcac431840CAC07644Fa2cA7465ecCcd23E38B95",
+  "version": "1",
+  "verified": {
+    "sourcify": true,
+    "blockscout": true
+  },
+  "factory": {
+    "address": "0x79D83B1B55B193AA2A045fda5B45bAc025C31c64",
+    "block": 20170633,
+    "tx": "0x6b040afc8052b4b507a7b819cca156eac7d364cebb80d792eb4af4e7035cbd06",
+    "token": "0xF4b4c183f26aaF1A1d55B90aA06CA67D61Aefcab",
+    "symbol": "ACROPOLUS",
+    "decimals": 18,
+    "amount": "10000000000000000000000",
+    "deployer": "0xAcac431840CAC07644Fa2cA7465ecCcd23E38B95",
+    "verified": {
+      "sourcify": true,
+      "blockscout": true
+    }
+  }
+}
